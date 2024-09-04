@@ -1,10 +1,10 @@
 ## Introduction
 
-This is an individual project (not a team-based project). You will be finding a dataset of information online and analyzing the data looking for insights within the data in a non-standard way. By the end of the course, you will be expected to visualize the data in a non-standard way (see the [D3](https://d3js.org) website for ideas). To complete this task you will want to use one of the following programming languages: JavaScript (p5js) or Processing (Java) [see your teacher for more information].
+This is an individual project (not a team-based project). You will be finding a dataset of information online and analyzing the data looking for insights within the data in a non-standard way. By the end of the course, you will be expected to visualize the data in an unconventional way (see the [D3](https://d3js.org) website for ideas). To complete this task we will be using JavaScript (using the p5js library).
 
-By the project deadline, you will have created a portfolio of non-standard visualizations of the dataset(s) you are working with. There will be multiple opportunities and tools learned that you *must* include, and some that you *might* include. Your portfolio of work must demonstrate all of the success criteria noted at the bottom of this document.
+By the project deadline, you will have created a portfolio of unconventional visualizations of the dataset(s) you are working with. There will be multiple opportunities and tools learned that you *must* include, and some that you *might* include. Your portfolio of work must demonstrate all of the success criteria noted at the bottom of this document.
 
-In this course we will be learning p5js (or Processing, see your teacher) which is a JavaScript-based language (Processing is Java-based) that allows you to quickly and easily get graphics onto the screen. p5js is the language used in the ICS2O/ICD2O course; however, the focus of this course is *very* different (data analysis instead of animations/art/game creation).
+In this course we will be learning p5js which is a JavaScript-based library that allows you to quickly and easily get graphics onto the screen. p5js is the language used in the ICS2O/ICD2O course; however, the focus of this course is *very* different (data analysis instead of animations/art/game creation).
 
 ## Planning 
 
@@ -19,23 +19,23 @@ Discuss the plan with your teacher based on the deadline(s) provided by your tea
 
 It is highly suggested that you build a GitHub account and post your work there (or something similar like GitLab, Bitbucket, etc.). This will help with portfolio building and demonstrating your understanding of the use of industry standard tools. This is *not* a requirement, but a suggestion.
 
-Throughout the course, the following topics will be covered. Anything marked with a ^ is directly connected to curriculum and will be assessed in the portfolio projects:
+Throughout the course, the following topics might be covered. Anything marked with a ^ is directly connected to curriculum and will be assessed in the portfolio projects:
 * ICS3U review
 * Perlin Noise
 * HTML DOM
 * Objects (using the constructor function) ^
 * Inheritance ^
 * Formal Documentation ^
-* Portfolio Project One (includes all the above concepts)
+* Portfolio - Project 01 (includes all the above concepts)
 * Reading Files ^
 * Regular Expressions
 * APIs (Wordnik) ^
 * RiTa
-* Portfolio Project Two (includes all concepts since Project One)
+* Portfolio - Project 02 (includes all concepts since Project One)
 * Recursion ^
 * Sorting ^
 * Searching ^
-* Portfolio Project Three (includes all concepts since Project Two)
+* Portfolio - Project 03 (includes all concepts since Project Two)
 
 Details about Project One, Two, and Three will be provided in class.
 
