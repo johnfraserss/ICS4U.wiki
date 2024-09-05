@@ -12,7 +12,7 @@ Complete the survey provided in-class to help me get to know you as a person now
 
 ### Letter
 
-In a word processing document, write me a letter dated January 12th, 2024 (near the end of the semester). This letter should contain the story of what happened to you between now and then. Pretend like it's the end of the semester and you are looking back, like a future-reflection letter. To guide your writing, discuss:
+In a word processing document, write me a letter dated January 10th, 2025 (near the end of the semester). This letter should contain the story of what happened to you between now and then. Pretend like it's the end of the semester and you are looking back, like a future-reflection letter. To guide your writing, discuss:
 
 * What commitments to yourself you made and kept,
 * How you kept those commitments,
