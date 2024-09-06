@@ -2,7 +2,7 @@
 
 These tasks are completed in-class once-a-month for the first four months of the course. Each project will be completed over multiple days. If these projects are missed, there are no opportunities to make them up.
 
-## Overarching Learning Goal(s) and Success Criteria
+## Learning Goal(s) and Success Criteria
 The [Overarching Learning Goal(s)](./images/ICS4U.jpg) for this include &#x1F4D8; _Project Management_.
 
 | Success Criteria | Look Fors |
