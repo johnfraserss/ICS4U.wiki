@@ -33,9 +33,5 @@ In a word processing document, write me a letter dated January 10th, 2025 (near 
 
 Typical responses in the past have ranged anywhere from 3 paragraphs to 3 pages.
 
-## Due Dates and Submission Details
-
-Please see the [due dates](./Due-Dates-and-Submission-Details) page for more details on when this is due and how to submit your work.
-
 #### Credit
 The letter portion of this has been taken and modified from the book [_"The Art of Possibility"_](https://www.penguinrandomhouse.ca/books/289694/the-art-of-possibility-by-rosamund-stone-zander-and-benjamin-zander/9780142001103) by Rosamund Stone Zander and Benjamin Zander
