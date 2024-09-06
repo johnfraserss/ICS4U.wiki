@@ -56,7 +56,7 @@ You will be presenting your work in a one-on-one manner with the teacher. This i
 * Cite all images used as hyperlinks, or embed the links directly in your work, as applicable. 
 * Your sources _**must**_ include at least two "industry publications" (i.e. academic journals, defended thesis papers, peer-review articles, etc.)
 
-## Overarching Learning Goal(s) and Success Criteria
+## Learning Goal(s) and Success Criteria
 The [Overarching Learning Goal(s)](./images/ICS4U.jpg) for this include &#x1F4D7; _Digital Sage_.  
 
 | Success Criteria | Look Fors |
