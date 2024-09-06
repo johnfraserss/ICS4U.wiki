@@ -49,7 +49,7 @@ If you have any sources or images you need to cite, follow these directions.
 * Cite your sources using IEEE format.
 * If used, cite any images used as hyperlinks in your code.
 
-## Overarching Learning Goal(s) and Success Criteria
+## Learning Goal(s) and Success Criteria
 The [Overarching Learning Goal(s)](./images/ICS4U.jpg) for this include &#x1F4D9; _Data Structures and Algorithms_.  
 
 | Success Criteria | Look Fors |
