@@ -39,10 +39,10 @@ Create a plan for:
 * How you want to combine the two topics above into a single new emerging product, and
 * How you plan to demonstrate the learning goals (see bottom of this page), and
 * How you plan to complete your research and compilation of data, and
-* How you will use your time throughout the course to make complete this project during class time, and
+* How you will use your time throughout the course to complete this project during class time, and
 * What you are going to use to present your work to the teacher?
 
-Discuss the plan with your teacher before the end of the third week of class. See your teacher for an exact date.
+Discuss the plan with your teacher before the end of the second week of class. See your teacher for an exact date.
 
 ## Product Creation
 
