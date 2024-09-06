@@ -23,7 +23,8 @@ Throughout the course, the following topics might be covered. Anything marked wi
 * ICS3U review
 * Perlin Noise
 * HTML DOM
-* Objects (using the constructor function) ^
+* Classes/Objects (using the constructor function) ^
+* [UML Class Diagrams](./UML-Notes) ^
 * Inheritance ^
 * Formal Documentation ^
 * Portfolio - Project 01 (includes all the above concepts)
