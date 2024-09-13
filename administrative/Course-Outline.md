@@ -39,7 +39,7 @@ This course enables students to further develop knowledge and skills in computer
 <tr>
  <td><b>Project Management</b></td>
  <td>Students will learn to manage the software development process effectively through all of its stages. Students will also learn to contribute and reflect on standard project management techniques through a student-managed team project.</td>
- <td><b>Projects could include:</b><br/>Element Systems, Season Systems, Team Project Planning, Team Project Development and Production, Closing a Team Project</td>
+ <td><b>Projects could include:</b><br/>Element Systems, Season Systems, Team Project Planning, Team Project Development and Production</td>
 </tr>
 <tr>
  <td><b>Digital Sage</b></td>
@@ -49,7 +49,7 @@ This course enables students to further develop knowledge and skills in computer
 <tr>
  <td><b>Final Summative Task</b></td>
  <td>A final task in the last two to three weeks of the course where students showcase their best learning in a meaningful way. All work is done in class during class time.</td>
- <td>Portfolio and Reflective Task</td>
+ <td>Closing a Team Project<br/>Portfolio and Reflective Task</td>
 </tr>
 </table>
 
