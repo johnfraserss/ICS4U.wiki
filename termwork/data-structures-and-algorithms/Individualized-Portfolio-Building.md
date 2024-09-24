@@ -25,10 +25,10 @@ Throughout the course, the following topics might be covered. Anything marked wi
 * HTML DOM
 * Classes/Objects (using the constructor function) ^
 * [UML Class Diagrams](./UML-Notes) ^
-* Inheritance ^
 * Formal Documentation ^
-* Portfolio - Project 01 (includes all the above concepts)
 * Reading Files ^
+* Portfolio - Project 01 (includes all the above concepts)
+* Inheritance ^  
 * Regular Expressions
 * APIs (Wordnik) ^
 * RiTa
