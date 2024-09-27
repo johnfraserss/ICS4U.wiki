@@ -7,7 +7,7 @@ The [Overarching Learning Goal(s)](./images/ICS4U.jpg) for this include &#x1F4D8
 
 | Success Criteria | Look Fors |
 | ---------------- | --------- |
-| &#x1F4D8; I can create a software project plan by producing a software scope document. | Explained in-class. |
+| &#x1F4D8; I can create a project plan by producing a scope document. | Explained in-class. |
 | &#x1F4D8; I can produce the product according to the project plan. | Explained in-class. |
 | &#x1F4D8; I can create user documentation according to the specifications of the project. | Explained in-class. |
 | &#x1F4D8; I can use an appropriate project management tool to manage the project components. | Explained in-class. |
