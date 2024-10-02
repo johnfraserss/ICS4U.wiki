@@ -1,6 +1,6 @@
 ## Introduction
 
-This is an individual project (not a team-based project). You will be finding a dataset of information online and analyzing the data looking for insights within the data in a non-standard way. By the end of the course, you will be expected to visualize the data in an unconventional way (see the [D3](https://d3js.org) website for ideas). To complete this task we will be using JavaScript (using the p5js library).
+This is an individual project (not a team-based project). You will be finding a dataset of information online and analyzing the data looking for insights within the data in a non-standard way. By the end of the course, you will be expected to visualize the data in an unconventional way (see the [D3](https://d3js.org) website or the [Information is Beautiful](https://informationisbeautiful.net/) website for ideas). To complete this task we will be using JavaScript (using the p5js library).
 
 By the project deadline, you will have created a portfolio of unconventional visualizations of the dataset(s) you are working with. There will be multiple opportunities and tools learned that you *must* include, and some that you *might* include. Your portfolio of work must demonstrate all of the success criteria noted at the bottom of this document.
 
