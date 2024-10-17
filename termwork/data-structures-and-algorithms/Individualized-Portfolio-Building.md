@@ -57,10 +57,10 @@ The [Overarching Learning Goal(s)](./images/ICS4U.jpg) for this include &#x1F4D9
 | &#x1F4D9; I can use integer division in computer programs. | To be co-created. |  
 | &#x1F4D9; I can use resultant remainders in computer programs. | To be co-created. |  
 | &#x1F4D9; I can complete type conversions. | To be co-created. |  
-| &#x1F4D9; I can decompose a problem into modules, classes, or abstract data types using an object-oriented design methodology (using classes, methods, etc. using UML, etc.). | To be co-created. |  
-| &#x1F4D9; I can apply the principle of reusability in program design (use of inheritance). | To be co-created. |  
-| &#x1F4D9; I can create a modular program that is divided among multiple files. | To be co-created. |  
 | &#x1F4D9; I can read from, and write to, an external file (i.e. database, API, text file, binary file, etc.). | To be co-created. |  
+| &#x1F4D9; I can decompose a problem into modules, classes, or abstract data types using an object-oriented design methodology (using classes, methods, etc. using UML, etc.). | To be co-created. |  
+| &#x1F4D9; I can create a modular program that is divided among multiple files. | To be co-created. |  
+| &#x1F4D9; I can apply the principle of reusability in program design (use of inheritance). | To be co-created. |  
 | &#x1F4D9; I can use one-dimensional arrays of compound data types (i.e. objects) | To be co-created. |  
 | &#x1F4D9; I can compare the efficiency of sorting algorithms, using run times and computational complexity analysis. | To be co-created. |  
 | &#x1F4D9; I can compare the efficiency of linear and binary searches, using run times and computational complexity analysis. | To be co-created. |  
