@@ -31,7 +31,7 @@ Throughout the course, the following topics might be covered. Anything marked wi
 * Inheritance ^  
 * Regular Expressions
 * APIs (Wordnik) ^
-* RiTa
+* RiTa ^
 * Portfolio - Project 02 (includes all concepts since Project One)
 * Recursion ^
 * Sorting ^
